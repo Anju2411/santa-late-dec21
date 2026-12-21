@@ -34,6 +34,11 @@ LINE = CANDIDATES[0]
 
 
 def check(line):
+    # Revised after first run: also guard the winner against the
+    # stale-gag list (traffic, weather, broken sleigh) so a future
+    # edit cannot drift back to a premise the field will flood.
+    stale = ("traffic", "snowstorm", "sleigh broke", "alarm clock")
+    assert not any(word in line.lower() for word in stale)
     assert len(set(CANDIDATES)) == 3
     assert all(1 <= len(c) <= GATE for c in CANDIDATES)
     assert "\n" not in line and line.strip() == line
