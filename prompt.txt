@@ -1,0 +1,5 @@
+Task: Santa's Late Delivery Excuse (u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9).
+Write one funny line: the excuse Santa gives for a late Christmas delivery. Gate 1-140 chars. Free entry, verified open entryFee null 2026-12-21.
+Judge criteria in order: 1) on-topic Santa excuse; 2) laugh, sharp fresh twist; 3) single line, fast turn; 4) Santa's voice warm/frazzled/sly; 5) clean wording.
+Approval: Anju batch 3 mini submit $0 approved 2026-12-21 09:52 WIB.
+Writing rules: English, one punch, at most 60% of gate, specific mundane detail, sting in last clause, avoid generic premises, 3 candidates, title 25-45 chars.
